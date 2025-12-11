@@ -1,0 +1,53 @@
+<div class="bg-violet-200 h-10 w-full border-2 border-violet-600 rounded-md my-4 p-2 flex justify-center items-center">
+  <h1 class="text-center text-mono font-extrabold text-[20px] ">Hello World</h1>
+</div>
+///!==m{t|r|b|l}-{size ,whatever u want apply}// for margin
+Margin is an external spacing which  pushes the elemnt from the others
+!---p{t|r|b|l}-{size ,whatever u want apply}// for padding 
+if p-size  if no any specifc then all side wiill be padding
+padding is an internal spacing so it add space inside  an element
+jit compiler
+
+&& we also mention the  background-color(bg)-#10172a;(in css)
+
+layouts and flex box: Structing UI
+
+/// for practice the flex box ->use flexBox Froggy
+   
+/// circle
+  <div class="flex flex-col items-center justify-center space-y-6 mt-2">
+  <div class="h-16 w-16 rounded-full bg-blue-500"></div>
+  <div class="h-16 w-16 rounded-full bg-orange-500"></div>
+  <div class="h-16 w-16 rounded-full bg-green-500"></div>
+</div>
+
+CSS Grid
+
+// for practice the css grid  use ->grid garden()
+
+//button sizze like
+
+<div class="grid grid-cols-5 gap-2 mt-2 mx-2 ">
+  <div class="h-16  rounded-full bg-blue-500"></div>
+  <div class="h-16  rounded-full bg-orange-500"></div>
+  <div class="h-16  rounded-full bg-green-500"></div>
+  <div class="h-16  rounded-full bg-orange-500"></div>
+  <div class="h-16  rounded-full bg-green-500"></div>
+</div>
+
+Media Queries & Responsive Design
+
+<div class="max-sm:bg-amber-500 max-md:bg-amber-700">
+  <p class=" text-white"> I appear on screen wider than 768px</p>
+</div>
+
+and for all extra read Responsive design on  the tailwand
+
+Darkmood in Tailwand css
+
+<div class="bg-white dark:bg-black text-black dark:text-white">
+  Dark mode Enabled
+</div>
+Toggling dark  Mode Manually
+
+      

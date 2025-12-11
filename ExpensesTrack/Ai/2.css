@@ -1,0 +1,75 @@
+/* Basic Reset and Body Styling */
+.body {
+    background-color: #10172a; /* Dark background */
+    display: flex; /* Use flexbox to center content */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically (optional, depends on min-height) */
+    min-height: 100vh; /* Ensure body covers the full viewport height */
+    margin: 0; /* Remove default body margin */
+    font-family: Arial, sans-serif;
+}
+
+/* Container for the Tracker */
+.tracker-container {
+    background-color: #f3f5f5; /* Light background for the box */
+    border: 1px solid #c0c0c0;
+    border-radius: 8px; /* Rounded corners */
+    padding: 30px;
+    width: 100%; /* Take full width of parent */
+    max-width: 400px; /* Max width to keep it readable */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+/* Heading Styling */
+.h1 {
+    text-align: center;
+    color: #333; /* Darker color for heading */
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* Input Group Styling */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block; /* Label takes full width */
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"], 
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Includes padding and border in the element's total width and height */
+}
+
+/* Button Styling */
+.add-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff; /* Primary color */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.add-button:hover {
+    background-color: #0056b3;
+}
+
+.expenses-list {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px dashed #ccc;
+}

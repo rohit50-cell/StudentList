@@ -1,0 +1,36 @@
+
+#para {
+    color: brown;
+}
+.Container {
+    background-color: blue;
+    /* background-image: url('Heart.jpg');
+    background-color: cover;
+    background-repeat: no-repeat;
+    background-position: center: */
+
+}
+/* section,p {
+    color: yellowgreen;
+ } */
+ .head {
+    display: flex;
+    flex-direction: row;
+    
+    color: chocolate;
+
+ }
+ div p {
+    font-family:'Courier New',Courier,Monospace;
+    font-size: large;
+    font-weight: bold;
+    font-style: italic;
+ }
+.main {
+
+    width:100px ;
+    padding: 10px;
+    margin:20px;
+    border:3px solid black;
+    text-align: center;
+} 
